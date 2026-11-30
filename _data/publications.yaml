@@ -3,7 +3,7 @@ papers:
     authors: "<b>Haiteng Zhao</b>, Yuzhe Gu, Songyang Gao, Jiesong Zhang, Zhouqi Hua, Lingkai Kong, Wenyong Huang, Shuya Zhao, Xiaotian Zhang, Chengzhi Xiong, Shuang Sun, Yan Wang, Dahua Lin, Xing Xie, Bowen Zhou, Disheng Xu, Wenwei Zhang"
     venue: "Technical report, 2026"
     paper_pdf: "https://zhao-ht.github.io/CoForest/CoForest.pdf"
-    project_page: "/projects/ghys-conjecture/"
+    project_page: "https://zhao-ht.github.io/CoForest/"
     ai4science: y
     agent: y
     theory: n
